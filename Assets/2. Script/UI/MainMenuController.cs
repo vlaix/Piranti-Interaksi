@@ -148,7 +148,7 @@ namespace TirtaBorneo.UI
             if (scoreComboManager != null && highScoreText != null)
             {
                 highScoreText.text =
-                    $"REKOR TERTINGGI: {scoreComboManager.HighScore:N0} PTS   |   JARAK TERJAUH: {scoreComboManager.BestDistanceMeters:N0} m";
+                    $"Highscore: {scoreComboManager.HighScore:N0}    |   Distance: {scoreComboManager.BestDistanceMeters:N0} m";
             }
         }
 
