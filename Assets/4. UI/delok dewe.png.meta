@@ -1,0 +1,639 @@
+fileFormatVersion: 2
+guid: 709f899dac5ff8945854e0004d299a8f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8661466300477389142
+    second: delok dewe_0
+  - first:
+      213: -630066232768170536
+    second: delok dewe_1
+  - first:
+      213: 8923554256832964861
+    second: delok dewe_2
+  - first:
+      213: -7630472378981155217
+    second: delok dewe_3
+  - first:
+      213: -577142812865424399
+    second: delok dewe_4
+  - first:
+      213: -1791058601123776691
+    second: delok dewe_5
+  - first:
+      213: -3505484009164613610
+    second: delok dewe_6
+  - first:
+      213: -7462811973526284155
+    second: delok dewe_7
+  - first:
+      213: -6404357263205925009
+    second: delok dewe_8
+  - first:
+      213: 6978314531479458530
+    second: delok dewe_9
+  - first:
+      213: 7886289109603219339
+    second: delok dewe_10
+  - first:
+      213: -7504660597538017011
+    second: delok dewe_11
+  - first:
+      213: 7278826033029902961
+    second: delok dewe_12
+  - first:
+      213: 4684701653612235199
+    second: delok dewe_13
+  - first:
+      213: -3766346264211559006
+    second: delok dewe_14
+  - first:
+      213: 1466975409562097222
+    second: delok dewe_15
+  - first:
+      213: 4537331424917440800
+    second: delok dewe_16
+  - first:
+      213: -7937544674942665683
+    second: delok dewe_17
+  - first:
+      213: -7798372488191676011
+    second: delok dewe_18
+  - first:
+      213: -1423243269319239139
+    second: delok dewe_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: delok dewe_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 893
+        width: 1131
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa647064a4a4cc780800000000000000
+      internalID: -8661466300477389142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_1
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 956
+        width: 371
+        height: 772
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d572ea791e8147f0800000000000000
+      internalID: -630066232768170536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_2
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 956
+        width: 515
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8247c4155d6db70800000000000000
+      internalID: 8923554256832964861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_3
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 1060
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ef56e9ccd1b1690800000000000000
+      internalID: -7630472378981155217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_4
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 1050
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f39c766ba39df7f0800000000000000
+      internalID: -577142812865424399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_5
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 1034
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d47fb1411b1e427e0800000000000000
+      internalID: -1791058601123776691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_6
+      rect:
+        serializedVersion: 2
+        x: 1658
+        y: 1023
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6185ee3ddd40a5fc0800000000000000
+      internalID: -3505484009164613610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 581
+        width: 1127
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5881f6cbc04ce6890800000000000000
+      internalID: -7462811973526284155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_8
+      rect:
+        serializedVersion: 2
+        x: 1243
+        y: 640
+        width: 970
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ffae730072f17a0800000000000000
+      internalID: -6404357263205925009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_9
+      rect:
+        serializedVersion: 2
+        x: 1782
+        y: 761
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e297cbf714f7d060800000000000000
+      internalID: 6978314531479458530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 257
+        width: 560
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b877eed692ab17d60800000000000000
+      internalID: 7886289109603219339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_11
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 297
+        width: 540
+        height: 229
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0130eba2f61ad790800000000000000
+      internalID: -7504660597538017011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_12
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 364
+        width: 267
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172fc9056b5930560800000000000000
+      internalID: 7278826033029902961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_13
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 364
+        width: 465
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb90e365557630140800000000000000
+      internalID: 4684701653612235199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_14
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 281
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2adec8417004bbbc0800000000000000
+      internalID: -3766346264211559006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_15
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 274
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6469e25dc5ebb5410800000000000000
+      internalID: 1466975409562097222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_16
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 273
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029cb6224e6d7fe30800000000000000
+      internalID: 4537331424917440800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_17
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 274
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2cbf3d4c2d28d190800000000000000
+      internalID: -7937544674942665683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_18
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 260
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591f72f1a8d96c390800000000000000
+      internalID: -7798372488191676011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: delok dewe_19
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 258
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ad24789cf9f3ce0800000000000000
+      internalID: -1423243269319239139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      delok dewe_0: -8661466300477389142
+      delok dewe_1: -630066232768170536
+      delok dewe_10: 7886289109603219339
+      delok dewe_11: -7504660597538017011
+      delok dewe_12: 7278826033029902961
+      delok dewe_13: 4684701653612235199
+      delok dewe_14: -3766346264211559006
+      delok dewe_15: 1466975409562097222
+      delok dewe_16: 4537331424917440800
+      delok dewe_17: -7937544674942665683
+      delok dewe_18: -7798372488191676011
+      delok dewe_19: -1423243269319239139
+      delok dewe_2: 8923554256832964861
+      delok dewe_3: -7630472378981155217
+      delok dewe_4: -577142812865424399
+      delok dewe_5: -1791058601123776691
+      delok dewe_6: -3505484009164613610
+      delok dewe_7: -7462811973526284155
+      delok dewe_8: -6404357263205925009
+      delok dewe_9: 6978314531479458530
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

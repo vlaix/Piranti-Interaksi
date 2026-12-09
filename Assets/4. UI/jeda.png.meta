@@ -1,0 +1,2537 @@
+fileFormatVersion: 2
+guid: 7477afbddcb0fc04ab4c35cb2531746a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 671120635171204799
+    second: jeda_0
+  - first:
+      213: -1846563835631881593
+    second: jeda_1
+  - first:
+      213: 2811962335683939715
+    second: jeda_2
+  - first:
+      213: -6231504610406901138
+    second: jeda_3
+  - first:
+      213: 2949025501081449664
+    second: jeda_4
+  - first:
+      213: -2018910429799469726
+    second: jeda_5
+  - first:
+      213: 1748127852998622378
+    second: jeda_6
+  - first:
+      213: 1418791516922615609
+    second: jeda_7
+  - first:
+      213: 7588043263951726291
+    second: jeda_8
+  - first:
+      213: -9023830897493381399
+    second: jeda_9
+  - first:
+      213: 6509585701822497724
+    second: jeda_10
+  - first:
+      213: 2134293293521369958
+    second: jeda_11
+  - first:
+      213: -6606201420122190874
+    second: jeda_12
+  - first:
+      213: 3901194226922860513
+    second: jeda_13
+  - first:
+      213: -5762599780020196633
+    second: jeda_14
+  - first:
+      213: 3680374196264979812
+    second: jeda_15
+  - first:
+      213: 6389558671441277882
+    second: jeda_16
+  - first:
+      213: -7555872487560226597
+    second: jeda_17
+  - first:
+      213: 7319695854962637705
+    second: jeda_18
+  - first:
+      213: -907538516411864095
+    second: jeda_19
+  - first:
+      213: -2596906630856291475
+    second: jeda_20
+  - first:
+      213: -6866054665912875859
+    second: jeda_21
+  - first:
+      213: -1589235961135466152
+    second: jeda_22
+  - first:
+      213: -5815482158520290775
+    second: jeda_23
+  - first:
+      213: 6790422405203676844
+    second: jeda_24
+  - first:
+      213: 3733638915598646803
+    second: jeda_25
+  - first:
+      213: 5271481380003742901
+    second: jeda_26
+  - first:
+      213: -3899740586213549595
+    second: jeda_27
+  - first:
+      213: -809865042201857218
+    second: jeda_28
+  - first:
+      213: -1790625986307098921
+    second: jeda_29
+  - first:
+      213: 6263470219020566926
+    second: jeda_30
+  - first:
+      213: 1734775291155956994
+    second: jeda_31
+  - first:
+      213: 4149665923454534971
+    second: jeda_32
+  - first:
+      213: 1242466657165488230
+    second: jeda_33
+  - first:
+      213: -4135196925949936680
+    second: jeda_34
+  - first:
+      213: -2990858800775738778
+    second: jeda_35
+  - first:
+      213: -1545855463992548667
+    second: jeda_36
+  - first:
+      213: 6919313808833407863
+    second: jeda_37
+  - first:
+      213: -3200881923497342959
+    second: jeda_38
+  - first:
+      213: 1964895105420655261
+    second: jeda_39
+  - first:
+      213: -3653762671732338271
+    second: jeda_40
+  - first:
+      213: -4677682600322000945
+    second: jeda_41
+  - first:
+      213: 8261155184733228751
+    second: jeda_42
+  - first:
+      213: -6800244282473952797
+    second: jeda_43
+  - first:
+      213: 455597559237591482
+    second: jeda_44
+  - first:
+      213: -7921252156146978214
+    second: jeda_45
+  - first:
+      213: -5009505222356232441
+    second: jeda_46
+  - first:
+      213: -9100817253275061981
+    second: jeda_47
+  - first:
+      213: 2040782661139967978
+    second: jeda_48
+  - first:
+      213: -8305543324298111289
+    second: jeda_49
+  - first:
+      213: 5147377619353883323
+    second: jeda_50
+  - first:
+      213: -7269116464146347574
+    second: jeda_51
+  - first:
+      213: 6438775811272317680
+    second: jeda_52
+  - first:
+      213: 998350615704094596
+    second: jeda_53
+  - first:
+      213: 9136264381093357384
+    second: jeda_54
+  - first:
+      213: -6669601934779917461
+    second: jeda_55
+  - first:
+      213: -6426112446957874121
+    second: jeda_56
+  - first:
+      213: -7581136098184611833
+    second: jeda_57
+  - first:
+      213: 2009318118889842460
+    second: jeda_58
+  - first:
+      213: -199980416080602744
+    second: jeda_59
+  - first:
+      213: -3564145933597683089
+    second: jeda_60
+  - first:
+      213: 5204477898504403850
+    second: jeda_61
+  - first:
+      213: -4156870435246941280
+    second: jeda_62
+  - first:
+      213: -613391663625644026
+    second: jeda_63
+  - first:
+      213: 8220008361401488387
+    second: jeda_64
+  - first:
+      213: 942993053952467528
+    second: jeda_65
+  - first:
+      213: -3734969621295565932
+    second: jeda_66
+  - first:
+      213: 4828155580612334178
+    second: jeda_67
+  - first:
+      213: -5939754243307941819
+    second: jeda_68
+  - first:
+      213: -6276787878581909756
+    second: jeda_69
+  - first:
+      213: 8564785227816402996
+    second: jeda_70
+  - first:
+      213: -3169529939180448103
+    second: jeda_71
+  - first:
+      213: -3896850692807015893
+    second: jeda_72
+  - first:
+      213: -4374457016340636802
+    second: jeda_73
+  - first:
+      213: 20940523045126222
+    second: jeda_74
+  - first:
+      213: 8644551054364581801
+    second: jeda_75
+  - first:
+      213: -1233102660919293177
+    second: jeda_76
+  - first:
+      213: 26919141293999059
+    second: jeda_77
+  - first:
+      213: 9023794558922849075
+    second: jeda_78
+  - first:
+      213: -6573685084130834367
+    second: jeda_79
+  - first:
+      213: -922774765701328011
+    second: jeda_80
+  - first:
+      213: -127935855693272710
+    second: jeda_81
+  - first:
+      213: -2579136991954133862
+    second: jeda_82
+  - first:
+      213: 8076985365384918179
+    second: jeda_83
+  - first:
+      213: 6828933534668998202
+    second: jeda_84
+  - first:
+      213: 3821607702014103054
+    second: jeda_85
+  - first:
+      213: 6353577720893709538
+    second: jeda_86
+  - first:
+      213: 2058947288225289370
+    second: jeda_87
+  - first:
+      213: 3531013106954837769
+    second: jeda_88
+  - first:
+      213: 6239392455088133900
+    second: jeda_89
+  - first:
+      213: 1003380704989245173
+    second: jeda_90
+  - first:
+      213: 6574141261855309935
+    second: jeda_91
+  - first:
+      213: -5094195927664153595
+    second: jeda_92
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: jeda_0
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 843
+        width: 1063
+        height: 426
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe60d479ac405900800000000000000
+      internalID: 671120635171204799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_1
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 1115
+        width: 91
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782341a99ffaf56e0800000000000000
+      internalID: -1846563835631881593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_2
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 1113
+        width: 99
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d083c88d8160720800000000000000
+      internalID: 2811962335683939715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_3
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 1114
+        width: 142
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6adc70a29f3589a0800000000000000
+      internalID: -6231504610406901138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_4
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 1232
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c43781911b0de820800000000000000
+      internalID: 2949025501081449664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_5
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1114
+        width: 119
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26da87629a36bf3e0800000000000000
+      internalID: -2018910429799469726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_6
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 1089
+        width: 46
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aacf2f33509924810800000000000000
+      internalID: 1748127852998622378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_7
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 1194
+        width: 15
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93792881e5f80b310800000000000000
+      internalID: 1418791516922615609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_8
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 1091
+        width: 107
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d6632835252e4960800000000000000
+      internalID: 7588043263951726291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_9
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 1088
+        width: 118
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee66b9eb99e4c280800000000000000
+      internalID: -9023830897493381399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_10
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 1207
+        width: 16
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb38710e4b1b65a50800000000000000
+      internalID: 6509585701822497724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_11
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 1114
+        width: 103
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66bf6d641788e9d10800000000000000
+      internalID: 2134293293521369958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_12
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 1212
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb8fee3fce0254a0800000000000000
+      internalID: -6606201420122190874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_13
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 1216
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efaa8fda73d32630800000000000000
+      internalID: 3901194226922860513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_14
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 1204
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eae62918022700b0800000000000000
+      internalID: -5762599780020196633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_15
+      rect:
+        serializedVersion: 2
+        x: 1498
+        y: 1171
+        width: 17
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d43e005d0531330800000000000000
+      internalID: 3680374196264979812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_16
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 1174
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab336c222c54ca850800000000000000
+      internalID: 6389558671441277882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_17
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 1179
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd853da5106242790800000000000000
+      internalID: -7555872487560226597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_18
+      rect:
+        serializedVersion: 2
+        x: 1227
+        y: 1137
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b72f24998c49560800000000000000
+      internalID: 7319695854962637705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_19
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 1148
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eb29451786c763f0800000000000000
+      internalID: -907538516411864095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_20
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 1127
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b44f0ad2fe5fbd0800000000000000
+      internalID: -2596906630856291475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_21
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 1085
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da489d5c8afd6b0a0800000000000000
+      internalID: -6866054665912875859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_22
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 1076
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8597e304056e1f9e0800000000000000
+      internalID: -1589235961135466152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_23
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 1082
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922b6cfd9c14b4fa0800000000000000
+      internalID: -5815482158520290775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_24
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 1087
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caec409433d6c3e50800000000000000
+      internalID: 6790422405203676844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_25
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1093
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ef4d3efcc80d330800000000000000
+      internalID: 3733638915598646803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_26
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 921
+        width: 115
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b48537b260182940800000000000000
+      internalID: 5271481380003742901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_27
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 925
+        width: 36
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9519a399651e9c0800000000000000
+      internalID: -3899740586213549595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_28
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 1077
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e333d83f808c2c4f0800000000000000
+      internalID: -809865042201857218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_29
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 1075
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6f490172b6627e0800000000000000
+      internalID: -1790625986307098921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_30
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 1068
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8185f99af05ce650800000000000000
+      internalID: 6263470219020566926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_31
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 919
+        width: 92
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205c972afe8231810800000000000000
+      internalID: 1734775291155956994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_32
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 926
+        width: 121
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b350d08eb23969930800000000000000
+      internalID: 4149665923454534971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_33
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 1077
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660bd9187d02e3110800000000000000
+      internalID: 1242466657165488230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_34
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1077
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db77781e44dc96c0800000000000000
+      internalID: -4135196925949936680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_35
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 920
+        width: 113
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a496654c55e76d0800000000000000
+      internalID: -2990858800775738778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_36
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 922
+        width: 94
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2a0a255a40c8ae0800000000000000
+      internalID: -1545855463992548667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_37
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 1030
+        width: 14
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b68f0cf37560060800000000000000
+      internalID: 6919313808833407863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_38
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 1012
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118c8fd79de2493d0800000000000000
+      internalID: -3200881923497342959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_39
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 1033
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a708b10b5b44b10800000000000000
+      internalID: 1964895105420655261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_40
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 967
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a1dfc1653a3b4dc0800000000000000
+      internalID: -3653762671732338271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_41
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 1020
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc718cb5578851fb0800000000000000
+      internalID: -4677682600322000945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_42
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 967
+        width: 63
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce866cfed485a270800000000000000
+      internalID: 8261155184733228751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_43
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 977
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e94245badda0a1a0800000000000000
+      internalID: -6800244282473952797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_44
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 973
+        width: 45
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab144e6f09b925600800000000000000
+      internalID: 455597559237591482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_45
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 960
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52ff80f12f021290800000000000000
+      internalID: -7921252156146978214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_46
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 979
+        width: 13
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7071ef0ba89aa7ab0800000000000000
+      internalID: -5009505222356232441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_47
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 927
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3213bc42de663b180800000000000000
+      internalID: -9100817253275061981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_48
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 974
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aef260d8401525c10800000000000000
+      internalID: 2040782661139967978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_49
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 977
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c61898e958ccbc80800000000000000
+      internalID: -8305543324298111289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_50
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 929
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2526e3ca82f6740800000000000000
+      internalID: 5147377619353883323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_51
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 947
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac90d9bd619ee1b90800000000000000
+      internalID: -7269116464146347574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_52
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 935
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa934b7c702b5950800000000000000
+      internalID: 6438775811272317680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_53
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 913
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487c552789adadd00800000000000000
+      internalID: 998350615704094596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_54
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 920
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847af117c088ace70800000000000000
+      internalID: 9136264381093357384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_55
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 903
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b5f2c9060d073a0800000000000000
+      internalID: -6669601934779917461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_56
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 921
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7341c58c6ccd1d6a0800000000000000
+      internalID: -6426112446957874121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_57
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 914
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708b0d1a2e46ac690800000000000000
+      internalID: -7581136098184611833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_58
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 914
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c176f2dee2882eb10800000000000000
+      internalID: 2009318118889842460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_59
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 907
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8891b710fd6893df0800000000000000
+      internalID: -199980416080602744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_60
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 904
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f62d144382c998ec0800000000000000
+      internalID: -3564145933597683089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_61
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 914
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8bf9bdf2150a3840800000000000000
+      internalID: 5204477898504403850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_62
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 917
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab58c9fc54df46c0800000000000000
+      internalID: -4156870435246941280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_63
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 891
+        width: 40
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6085865288bcc77f0800000000000000
+      internalID: -613391663625644026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_64
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 910
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3049310ad06531270800000000000000
+      internalID: 8220008361401488387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_65
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 907
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8426f76bf2f261d00800000000000000
+      internalID: 942993053952467528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_66
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 903
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4937dcb0be8ba2cc0800000000000000
+      internalID: -3734969621295565932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_67
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 907
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262d7be7bed010340800000000000000
+      internalID: 4828155580612334178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_68
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 908
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540d2826cf0c19da0800000000000000
+      internalID: -5939754243307941819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_69
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 909
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407c5a62eae54e8a0800000000000000
+      internalID: -6276787878581909756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_70
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 908
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430828959ca3cd670800000000000000
+      internalID: 8564785227816402996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_71
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 841
+        width: 631
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9961f2e20519304d0800000000000000
+      internalID: -3169529939180448103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_72
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 885
+        width: 45
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b22c088f0fa9be9c0800000000000000
+      internalID: -3896850692807015893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_73
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 888
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b1dcf358eca43c0800000000000000
+      internalID: -4374457016340636802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_74
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 889
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4004857b456a4000800000000000000
+      internalID: 20940523045126222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_75
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 889
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af1126126d97f770800000000000000
+      internalID: 8644551054364581801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_76
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 891
+        width: 50
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b0154c9a323eee0800000000000000
+      internalID: -1233102660919293177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_77
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 892
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3cc7ef0d2af5000800000000000000
+      internalID: 26919141293999059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_78
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 893
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bf2ba5755fa3d70800000000000000
+      internalID: 9023794558922849075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_79
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 893
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148091fae3495c4a0800000000000000
+      internalID: -6573685084130834367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_80
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 893
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5739daa5d35a133f0800000000000000
+      internalID: -922774765701328011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_81
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 893
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79ed5f540b793ef0800000000000000
+      internalID: -127935855693272710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_82
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 893
+        width: 26
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c11871290153cd0800000000000000
+      internalID: -2579136991954133862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_83
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 893
+        width: 45
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4fbc76567371070800000000000000
+      internalID: 8076985365384918179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_84
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 890
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36c2b85ede35ce50800000000000000
+      internalID: 6828933534668998202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_85
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 888
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e827d05f3190530800000000000000
+      internalID: 3821607702014103054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_86
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 887
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec94b246417c2850800000000000000
+      internalID: 6353577720893709538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_87
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 885
+        width: 22
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a941ced56a9d29c10800000000000000
+      internalID: 2058947288225289370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_88
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 841
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f9a4176bda00130800000000000000
+      internalID: 3531013106954837769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_89
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 841
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07d7c35166c69650800000000000000
+      internalID: 6239392455088133900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_90
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 843
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe6d5f5f69bced00800000000000000
+      internalID: 1003380704989245173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_91
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 840
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60cf1875aa0c3b50800000000000000
+      internalID: 6574141261855309935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: jeda_92
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 842
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c26534bc7cd49b0800000000000000
+      internalID: -5094195927664153595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 551cd37956d382349a875eef481a337c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      jeda_0: 671120635171204799
+      jeda_1: -1846563835631881593
+      jeda_10: 6509585701822497724
+      jeda_11: 2134293293521369958
+      jeda_12: -6606201420122190874
+      jeda_13: 3901194226922860513
+      jeda_14: -5762599780020196633
+      jeda_15: 3680374196264979812
+      jeda_16: 6389558671441277882
+      jeda_17: -7555872487560226597
+      jeda_18: 7319695854962637705
+      jeda_19: -907538516411864095
+      jeda_2: 2811962335683939715
+      jeda_20: -2596906630856291475
+      jeda_21: -6866054665912875859
+      jeda_22: -1589235961135466152
+      jeda_23: -5815482158520290775
+      jeda_24: 6790422405203676844
+      jeda_25: 3733638915598646803
+      jeda_26: 5271481380003742901
+      jeda_27: -3899740586213549595
+      jeda_28: -809865042201857218
+      jeda_29: -1790625986307098921
+      jeda_3: -6231504610406901138
+      jeda_30: 6263470219020566926
+      jeda_31: 1734775291155956994
+      jeda_32: 4149665923454534971
+      jeda_33: 1242466657165488230
+      jeda_34: -4135196925949936680
+      jeda_35: -2990858800775738778
+      jeda_36: -1545855463992548667
+      jeda_37: 6919313808833407863
+      jeda_38: -3200881923497342959
+      jeda_39: 1964895105420655261
+      jeda_4: 2949025501081449664
+      jeda_40: -3653762671732338271
+      jeda_41: -4677682600322000945
+      jeda_42: 8261155184733228751
+      jeda_43: -6800244282473952797
+      jeda_44: 455597559237591482
+      jeda_45: -7921252156146978214
+      jeda_46: -5009505222356232441
+      jeda_47: -9100817253275061981
+      jeda_48: 2040782661139967978
+      jeda_49: -8305543324298111289
+      jeda_5: -2018910429799469726
+      jeda_50: 5147377619353883323
+      jeda_51: -7269116464146347574
+      jeda_52: 6438775811272317680
+      jeda_53: 998350615704094596
+      jeda_54: 9136264381093357384
+      jeda_55: -6669601934779917461
+      jeda_56: -6426112446957874121
+      jeda_57: -7581136098184611833
+      jeda_58: 2009318118889842460
+      jeda_59: -199980416080602744
+      jeda_6: 1748127852998622378
+      jeda_60: -3564145933597683089
+      jeda_61: 5204477898504403850
+      jeda_62: -4156870435246941280
+      jeda_63: -613391663625644026
+      jeda_64: 8220008361401488387
+      jeda_65: 942993053952467528
+      jeda_66: -3734969621295565932
+      jeda_67: 4828155580612334178
+      jeda_68: -5939754243307941819
+      jeda_69: -6276787878581909756
+      jeda_7: 1418791516922615609
+      jeda_70: 8564785227816402996
+      jeda_71: -3169529939180448103
+      jeda_72: -3896850692807015893
+      jeda_73: -4374457016340636802
+      jeda_74: 20940523045126222
+      jeda_75: 8644551054364581801
+      jeda_76: -1233102660919293177
+      jeda_77: 26919141293999059
+      jeda_78: 9023794558922849075
+      jeda_79: -6573685084130834367
+      jeda_8: 7588043263951726291
+      jeda_80: -922774765701328011
+      jeda_81: -127935855693272710
+      jeda_82: -2579136991954133862
+      jeda_83: 8076985365384918179
+      jeda_84: 6828933534668998202
+      jeda_85: 3821607702014103054
+      jeda_86: 6353577720893709538
+      jeda_87: 2058947288225289370
+      jeda_88: 3531013106954837769
+      jeda_89: 6239392455088133900
+      jeda_9: -9023830897493381399
+      jeda_90: 1003380704989245173
+      jeda_91: 6574141261855309935
+      jeda_92: -5094195927664153595
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
