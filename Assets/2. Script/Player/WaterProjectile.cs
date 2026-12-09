@@ -4,13 +4,19 @@ using TirtaBorneo.Track;
 namespace TirtaBorneo.Player
 {
     /// <summary>
-    /// Pooled water projectile moving forward along a lane in Logical Track Space.
+    /// Pooled water projectile moving forward along a lane in Logical Track Space,
+    /// oriented toward its projected path to the vanishing point.
     /// </summary>
     public class WaterProjectile : TrackEntity
     {
         [Header("Projectile Settings")]
         [SerializeField] private float speed = 95.0f;
         [SerializeField] private float maxRange = 45.0f;
+
+        [Header("Orientation")]
+        [Tooltip("Sudut offset jika ujung depan sprite air tidak menghadap ke kanan (+X). Default -90 jika sprite menghadap ke atas (+Y).")]
+        [SerializeField] private float spriteForwardAngleOffset = -90f;
+        [SerializeField] private float lookAheadDepth = 2.0f;
 
         private float prevZDepth;
         private float damage;
@@ -41,6 +47,7 @@ namespace TirtaBorneo.Player
             }
 
             SetLogicalPosition(lanePos, heightOffset, startZ);
+            AlignToProjectionDirection();
         }
 
         /// <summary>
@@ -51,7 +58,24 @@ namespace TirtaBorneo.Player
             prevZDepth = ZDepth;
             ZDepth += speed * dt;
             ApplyProjection();
+            AlignToProjectionDirection();
             return ZDepth >= maxRange;
+        }
+
+        private void AlignToProjectionDirection()
+        {
+            Vector3 currentScreenPos = transform.position;
+            float nextZ = Mathf.Min(Pseudo3DProjection.MaxSpawnDepth, ZDepth + lookAheadDepth);
+            Vector3 nextScreenPos = Pseudo3DProjection.ProjectToScreen(LanePos, HeightOffset, nextZ);
+
+            Vector3 delta = nextScreenPos - currentScreenPos;
+            if (delta.sqrMagnitude < 0.000001f)
+            {
+                return;
+            }
+
+            float angle = Mathf.Atan2(delta.y, delta.x) * Mathf.Rad2Deg + spriteForwardAngleOffset;
+            transform.rotation = Quaternion.Euler(0f, 0f, angle);
         }
     }
 }
